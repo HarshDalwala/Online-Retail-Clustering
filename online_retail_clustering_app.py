@@ -34,7 +34,7 @@ st.caption("Unsupervised Machine Learning Project")
 # OR update the full path below.
 # ---------------------------------------------------------
 base_folder = Path(
-    r"C:\Users\admin\Desktop\Tops Technology\Machine Learning\data set\0 Projects\0 Final Projects\Project 5 - Clustering - online retail\OnlineRetail.csv"
+    r"OnlineRetail.csv"
 )
 
 if not base_folder.exists():
