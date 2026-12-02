@@ -1,1 +1,1 @@
-# Online-Retail-Clustering
+# wholesale-customer-segmentation
